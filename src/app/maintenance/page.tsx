@@ -1,0 +1,1 @@
+import{DashboardShell}from"@/components/dashboard-shell";import{MaintenanceView}from"@/components/maintenance-view";import{getSession}from"@/lib/auth";export default async function Page(){const s=await getSession();return <DashboardShell active="maintenance" email={s?.email}><MaintenanceView/></DashboardShell>}

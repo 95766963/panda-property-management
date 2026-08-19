@@ -1,0 +1,1 @@
+import{DashboardShell}from"@/components/dashboard-shell";import{SettingsView}from"@/components/settings-view";import{getSession}from"@/lib/auth";export default async function Page(){const s=await getSession();return <DashboardShell active="settings" email={s?.email}><SettingsView/></DashboardShell>}
